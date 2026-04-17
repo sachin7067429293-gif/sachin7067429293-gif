@@ -1,16 +1,31 @@
 ## Hi there 👋
 
-<!--
-**sachin7067429293-gif/sachin7067429293-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋 I'm Sachin
 
-Here are some ideas to get you started:
+🚀 AI & Python Developer  
+📚 Currently learning Machine Learning & RAG Systems  
+💡 Building real-world projects  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+---
+
+## 🛠️ Skills
+- Python
+- NumPy
+- Pandas
+- AI Fundamentals
+- Prompt Engineering
+- Author
+
+---
+
+## 📌 Projects
+- House Price Prediction Model
+- Python Automation Tools
+- Publish Book Agile & Devops in Practice
+  
+
+---
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/sachinkushwah-ai/
